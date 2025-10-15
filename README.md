@@ -47,3 +47,18 @@ Pada saat pengecekan rutin, indikator **merah** terlihat menyala pada salah satu
 ### 🧭 Recommended Actions
 1. **Periksa iLO (Integrated Lights-Out)**  
    Gunakan remote management untuk membaca log hardware:
+4. **Tindakan Lanjut**
+- Jika kerusakan minor → lakukan restart & monitoring ulang.
+- Jika hardware rusak → ganti komponen atau klaim garansi.
+- Catat dalam **Incident Report** dan laporkan ke **Data Center Supervisor**.
+
+
+---
+
+## 🧩 3. SQL Case Analysis: Problem ATM Database
+
+### 📜 Query
+```sql
+SELECT TicketId, TerminalId, Problem, Status, CreatedDate
+FROM ProblemATM
+WHERE Status = 'Open';
